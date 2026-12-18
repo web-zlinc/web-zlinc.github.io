@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>krillin</name>
+    <email>zlinchong@163.com</email>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <icon>https://www.gravatar.com/avatar/4315c4483a7a8c170fb77546a87e1abb</icon>
+  <id>https://web-zlinc.github.io/</id>
+  <link href="https://web-zlinc.github.io/" rel="alternate"/>
+  <link href="https://web-zlinc.github.io/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, krillin</rights>
+  <subtitle>了解真相，才能真正获得自由</subtitle>
+  <title>Lin的博客</title>
+  <updated>2026-12-18T02:55:21.100Z</updated>
+  <entry>
+    <author>
+      <name>krillin</name>
+      <email>zlinchong@163.com</email>
+    </author>
+    <category term="AI 笔记" scheme="https://web-zlinc.github.io/categories/AI-%E7%AC%94%E8%AE%B0/"/>
+    <category term="大模型" scheme="https://web-zlinc.github.io/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
+    <category term="AI" scheme="https://web-zlinc.github.io/tags/AI/"/>
+    <category term="MCP" scheme="https://web-zlinc.github.io/tags/MCP/"/>
+    <category term="Agent" scheme="https://web-zlinc.github.io/tags/Agent/"/>
+    <id>https://web-zlinc.github.io/2025/01/22/aiConceptSystem/</id>
+    <link href="https://web-zlinc.github.io/2025/01/22/aiConceptSystem/"/>
+    <published>2025-01-22T10:04:05.000Z</published>
+    <summary>
+      <![CDATA[<p>大模型应用开发涉及的概念很多：Token、Context、Prompt、Tool、MCP、Agent、Agent Skill……单独看每个词都不难，难的是把它们放进同一张图里，理解彼此的关系。</p>
+<p>这篇笔记按「底层引擎 → 数据单位 → 记忆空间 → 交互接口 → 外部能力 → 工具标准 → 决策系统 → 任务定制」的顺序，把九个概念串成一条链路。读完这条线，你对 AI 应用的整体结构会有一个清晰的全景。</p>]]>
+    </summary>
+    <title>从大模型到 Agent Skill：一条链路看懂 AI 应用开发的核心概念</title>
+    <updated>2026-12-18T02:55:21.100Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>krillin</name>
+      <email>zlinchong@163.com</email>
+    </author>
+    <category term="工程与部署" scheme="https://web-zlinc.github.io/categories/%E5%B7%A5%E7%A8%8B%E4%B8%8E%E9%83%A8%E7%BD%B2/"/>
+    <category term="html" scheme="https://web-zlinc.github.io/tags/html/"/>
+    <category term="css" scheme="https://web-zlinc.github.io/tags/css/"/>
+    <category term="javascript" scheme="https://web-zlinc.github.io/tags/javascript/"/>
+    <category term="插件部署" scheme="https://web-zlinc.github.io/tags/%E6%8F%92%E4%BB%B6%E9%83%A8%E7%BD%B2/"/>
+    <id>https://web-zlinc.github.io/2024/03/22/chromeExtend/</id>
+    <link href="https://web-zlinc.github.io/2024/03/22/chromeExtend/"/>
+    <published>2024-03-22T19:05:00.000Z</published>
+    <summary>
+      <![CDATA[<p>Chrome 扩展本质上是用 Web 技术（HTML、CSS、JavaScript）编写的小程序，用来增强或修改浏览器行为。对前端开发者来说上手成本很低，但要真正跑通「开发 → 打包 → 自建服务器分发 → 自动更新」这条链路，还是有不少细节需要注意。</p>
+<p>这篇文章基于 Manifest V3，先梳理扩展的核心组成，再给出消息通信的正确写法，最后完整走一遍自建服务器的部署与实时更新流程。</p>]]>
+    </summary>
+    <title>Chrome扩展程序的开发及服务器部署实时更新</title>
+    <updated>2026-12-15T11:05:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>krillin</name>
+      <email>zlinchong@163.com</email>
+    </author>
+    <category term="前端基础" scheme="https://web-zlinc.github.io/categories/%E5%89%8D%E7%AB%AF%E5%9F%BA%E7%A1%80/"/>
+    <category term="javascript" scheme="https://web-zlinc.github.io/tags/javascript/"/>
+    <id>https://web-zlinc.github.io/2023/08/05/designMode/</id>
+    <link href="https://web-zlinc.github.io/2023/08/05/designMode/"/>
+    <published>2023-08-05T11:18:00.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><blockquote>
+<p>  在我最初的认知中，设计模式是后端 Java 开发领域里的专有名词。受此影响，作为前端开发者的我接触得并不多，甚至愚昧地认为前端不存在设计模式这一说法。随着时间的推移，工作之余通过阅读掘金平台上的相关技术文章、调试并阅读 Vue 源码，再加上最近刚刚读完《JavaScript 设计模式与开发实践》一书，我终于对设计模式有了系统的了解，也由此打破了“设计模式只存在于后端 Java 开发语言”的局限认知。下面主要结合这本书，梳理个人对设计模式的全新认识。</p>
+</blockquote>]]>
+    </summary>
+    <title>前端设计模式总结</title>
+    <updated>2026-12-18T02:55:21.100Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>krillin</name>
+      <email>zlinchong@163.com</email>
+    </author>
+    <category term="网络与性能" scheme="https://web-zlinc.github.io/categories/%E7%BD%91%E7%BB%9C%E4%B8%8E%E6%80%A7%E8%83%BD/"/>
+    <category term="http" scheme="https://web-zlinc.github.io/tags/http/"/>
+    <id>https://web-zlinc.github.io/2022/07/05/breakpointResume/</id>
+    <link href="https://web-zlinc.github.io/2022/07/05/breakpointResume/"/>
+    <published>2022-07-05T11:18:00.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><blockquote>
+<p>相信大家都做过上传文件的需求，其中不可避免会遇到大文件上传：由于需要上传大量数据，整个上传过程较慢，而前后端交互不可能无限制等待，这就导致大文件上传经常因超时而失败。因此为了规避这类问题，我们需要对大文件上传做单独处理，这就涉及分片上传和断点续传两个概念。</p>
+</blockquote>]]>
+    </summary>
+    <title>大文件如何做断点续传</title>
+    <updated>2026-12-18T02:55:21.100Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>krillin</name>
+      <email>zlinchong@163.com</email>
+    </author>
+    <category term="工程与部署" scheme="https://web-zlinc.github.io/categories/%E5%B7%A5%E7%A8%8B%E4%B8%8E%E9%83%A8%E7%BD%B2/"/>
+    <category term="umi" scheme="https://web-zlinc.github.io/tags/umi/"/>
+    <category term="react" scheme="https://web-zlinc.github.io/tags/react/"/>
+    <id>https://web-zlinc.github.io/2022/05/11/buildProject/</id>
+    <link href="https://web-zlinc.github.io/2022/05/11/buildProject/"/>
+    <published>2022-05-11T15:21:00.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><blockquote>
+<p>作为一名前端开发者，随着经验的不断积累，对于项目搭建或多或少都会有所了解。笔者梳理出的大致工作包含以下步骤：</p>
+<ul>
+<li>了解项目背景及业务</li>
+<li>根据项目需求做技术选型</li>
+<li>项目大致框架搭建</li>
+<li>编码规范约束</li>
+<li>基本的通用工具类、组件封装、通用样式梳理</li>
+<li>后期的代码维护与优化工作</li>
+</ul>
+</blockquote>]]>
+    </summary>
+    <title>记从零搭建项目过程中的注意点</title>
+    <updated>2026-12-18T02:55:21.100Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>krillin</name>
+      <email>zlinchong@163.com</email>
+    </author>
+    <category term="网络与性能" scheme="https://web-zlinc.github.io/categories/%E7%BD%91%E7%BB%9C%E4%B8%8E%E6%80%A7%E8%83%BD/"/>
+    <category term="http/https" scheme="https://web-zlinc.github.io/tags/http-https/"/>
+    <category term="http1/http2/http3" scheme="https://web-zlinc.github.io/tags/http1-http2-http3/"/>
+    <id>https://web-zlinc.github.io/2022/02/11/http/</id>
+    <link href="https://web-zlinc.github.io/2022/02/11/http/"/>
+    <published>2022-02-11T19:50:00.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="http-和-https"><a href="#http-和-https" class="headerlink" title="http 和 https"></a>http 和 https</h3><h4 id="基本概念"><a href="#基本概念" class="headerlink" title="基本概念"></a>基本概念</h4><blockquote>
+<p><strong>HTTP：</strong> 客户端与服务器之间请求和应答的标准（基于 TCP），用于从 WWW 服务器传输超文本到本地浏览器的超文本传输协议。</p>
+<p><strong>HTTPS：</strong> 以安全为目标的 HTTP 通道，即在 HTTP 下加入 SSL 层进行加密。其作用是建立一条信息安全通道，确保数据的传输，并确保网站的真实性。</p>
+</blockquote>]]>
+    </summary>
+    <title>http进阶</title>
+    <updated>2026-12-18T02:55:21.100Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>krillin</name>
+      <email>zlinchong@163.com</email>
+    </author>
+    <category term="网络与性能" scheme="https://web-zlinc.github.io/categories/%E7%BD%91%E7%BB%9C%E4%B8%8E%E6%80%A7%E8%83%BD/"/>
+    <category term="SEO" scheme="https://web-zlinc.github.io/tags/SEO/"/>
+    <category term="SSR" scheme="https://web-zlinc.github.io/tags/SSR/"/>
+    <category term="HTML/JavaScript/CSS" scheme="https://web-zlinc.github.io/tags/HTML-JavaScript-CSS/"/>
+    <id>https://web-zlinc.github.io/2022/01/18/SEO/</id>
+    <link href="https://web-zlinc.github.io/2022/01/18/SEO/"/>
+    <published>2022-01-18T14:20:00.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h3><blockquote>
+<p>相信大家对 SEO 并不陌生，其全称是 Search Engine Optimization，即搜索引擎优化。SEO 随搜索引擎的出现而来，两者相互促进、互利共生。SEO 的存在，就是为了提升网页在搜索引擎自然搜索结果中的收录数量以及排序位置而做的优化行为；优化的目的在于提升网站在搜索引擎中的权重，增加对搜索引擎的友好度，使用户访问网站时能排在前面。</p>
+</blockquote>]]>
+    </summary>
+    <title>前端有利于SEO的操作总结</title>
+    <updated>2026-12-18T02:55:21.100Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>krillin</name>
+      <email>zlinchong@163.com</email>
+    </author>
+    <category term="前端基础" scheme="https://web-zlinc.github.io/categories/%E5%89%8D%E7%AB%AF%E5%9F%BA%E7%A1%80/"/>
+    <category term="javaScript" scheme="https://web-zlinc.github.io/tags/javaScript/"/>
+    <id>https://web-zlinc.github.io/2021/12/16/DataStructureAndAlgorithm/</id>
+    <link href="https://web-zlinc.github.io/2021/12/16/DataStructureAndAlgorithm/"/>
+    <published>2021-12-16T22:16:00.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="栈（FILO-first-in-last-out）"><a href="#栈（FILO-first-in-last-out）" class="headerlink" title="栈（FILO, first in last out）"></a>栈（FILO, first in last out）</h3><blockquote>
+<p>是一种受限的数据结构，插入与删除元素均在栈顶进行。</p>
+</blockquote>
+<p><strong>模拟实现方式</strong></p>
+<ul>
+<li>用数组来模拟</li>
+<li>用链表来模拟</li>
+</ul>]]>
+    </summary>
+    <title>数据结构与算法（上）</title>
+    <updated>2026-12-18T02:55:21.100Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>krillin</name>
+      <email>zlinchong@163.com</email>
+    </author>
+    <category term="框架实践" scheme="https://web-zlinc.github.io/categories/%E6%A1%86%E6%9E%B6%E5%AE%9E%E8%B7%B5/"/>
+    <category term="javaScript" scheme="https://web-zlinc.github.io/tags/javaScript/"/>
+    <category term="vue" scheme="https://web-zlinc.github.io/tags/vue/"/>
+    <id>https://web-zlinc.github.io/2021/12/08/vueSource/</id>
+    <link href="https://web-zlinc.github.io/2021/12/08/vueSource/"/>
+    <published>2021-12-08T22:39:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><blockquote>
+<p>一直想探索一下 Vue 源码的奥秘，刚好最近工作任务不重、没有加班，便利用工作之余的时间研究了一番。下面是这个过程中对部分知识点的梳理，并不全面，也仍在学习中，会不断完善更新。</p>
+</blockquote>
+<h2 id="观察者模式"><a href="#观察者模式" class="headerlink" title="观察者模式"></a>观察者模式</h2><p>类似于 Node 的 Event 模块：使用一个容器对象来存储注册的事件，提供 <code>on</code> 方法注册事件、<code>off</code> 方法移除事件、<code>emit</code> 方法触发事件。示例如下：</p>]]>
+    </summary>
+    <title>vue源码分析心得</title>
+    <updated>2026-12-18T02:55:21.100Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>krillin</name>
+      <email>zlinchong@163.com</email>
+    </author>
+    <category term="前端基础" scheme="https://web-zlinc.github.io/categories/%E5%89%8D%E7%AB%AF%E5%9F%BA%E7%A1%80/"/>
+    <category term="typeScript" scheme="https://web-zlinc.github.io/tags/typeScript/"/>
+    <id>https://web-zlinc.github.io/2021/10/09/typeScript/</id>
+    <link href="https://web-zlinc.github.io/2021/10/09/typeScript/"/>
+    <published>2021-10-09T10:55:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="定义"><a href="#定义" class="headerlink" title="定义"></a>定义</h2><ul>
+<li>是 JavaScript 的一个超集，提供最新的、不断发展的 JavaScript 特性。</li>
+<li>能够解决大型项目中的代码复杂性问题。</li>
+</ul>]]>
+    </summary>
+    <title>TypeScript 基本语法</title>
+    <updated>2026-12-18T02:55:21.100Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>krillin</name>
+      <email>zlinchong@163.com</email>
+    </author>
+    <category term="框架实践" scheme="https://web-zlinc.github.io/categories/%E6%A1%86%E6%9E%B6%E5%AE%9E%E8%B7%B5/"/>
+    <category term="winged" scheme="https://web-zlinc.github.io/tags/winged/"/>
+    <category term="winged-cli" scheme="https://web-zlinc.github.io/tags/winged-cli/"/>
+    <id>https://web-zlinc.github.io/2021/09/16/winged/</id>
+    <link href="https://web-zlinc.github.io/2021/09/16/winged/"/>
+    <published>2021-09-16T16:11:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><blockquote>
+<p>Winged 是一个跨平台、现代化、ts-first 的泛前端框架，目前支持微信小程序、网页开发。</p>
+</blockquote>]]>
+    </summary>
+    <title>winged 框架学习</title>
+    <updated>2026-12-18T02:55:21.100Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>krillin</name>
+      <email>zlinchong@163.com</email>
+    </author>
+    <category term="前端基础" scheme="https://web-zlinc.github.io/categories/%E5%89%8D%E7%AB%AF%E5%9F%BA%E7%A1%80/"/>
+    <category term="react" scheme="https://web-zlinc.github.io/tags/react/"/>
+    <category term="html" scheme="https://web-zlinc.github.io/tags/html/"/>
+    <category term="css" scheme="https://web-zlinc.github.io/tags/css/"/>
+    <category term="js" scheme="https://web-zlinc.github.io/tags/js/"/>
+    <category term="vue" scheme="https://web-zlinc.github.io/tags/vue/"/>
+    <category term="webpack" scheme="https://web-zlinc.github.io/tags/webpack/"/>
+    <id>https://web-zlinc.github.io/2021/07/26/interview/</id>
+    <link href="https://web-zlinc.github.io/2021/07/26/interview/"/>
+    <published>2021-07-26T20:17:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><blockquote>
+<p>本文梳理笔者在过往面试过程中记录的相关面试题。</p>
+</blockquote>]]>
+    </summary>
+    <title>面试总结</title>
+    <updated>2026-12-18T02:55:21.100Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>krillin</name>
+      <email>zlinchong@163.com</email>
+    </author>
+    <category term="框架实践" scheme="https://web-zlinc.github.io/categories/%E6%A1%86%E6%9E%B6%E5%AE%9E%E8%B7%B5/"/>
+    <category term="react" scheme="https://web-zlinc.github.io/tags/react/"/>
+    <category term="typeScript" scheme="https://web-zlinc.github.io/tags/typeScript/"/>
+    <category term="GGEditor" scheme="https://web-zlinc.github.io/tags/GGEditor/"/>
+    <id>https://web-zlinc.github.io/2021/06/14/projectShare/</id>
+    <link href="https://web-zlinc.github.io/2021/06/14/projectShare/"/>
+    <published>2021-06-14T22:37:00.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><blockquote>
+<p>两个月前接触到一个新项目，整个项目的前端工程使用 Umi 脚手架搭建，工程目录由不同的模块组成，而这里的每个模块本身也是一个子工程，我接触到的是其中一个子工程。技术栈主要有 <code>React + Dva + Umi + Antd + GGEditor + TypeScript</code>，模块功能主要是做图谱可视化展示，并在此基础上完成节点的配置、删除和查询操作。本文着重记录项目开发过程中踩过的坑，并顺带梳理关键技术栈的使用。</p>
+</blockquote>]]>
+    </summary>
+    <title>React+Dva+Umi+Antd项目日常开发问题清单</title>
+    <updated>2026-12-18T02:55:21.100Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>krillin</name>
+      <email>zlinchong@163.com</email>
+    </author>
+    <category term="框架实践" scheme="https://web-zlinc.github.io/categories/%E6%A1%86%E6%9E%B6%E5%AE%9E%E8%B7%B5/"/>
+    <category term="react" scheme="https://web-zlinc.github.io/tags/react/"/>
+    <category term="vue" scheme="https://web-zlinc.github.io/tags/vue/"/>
+    <id>
+      <![CDATA[https://web-zlinc.github.io/2021/05/09/vue&react-comparison/]]>
+    </id>
+    <link href="https://web-zlinc.github.io/2021/05/09/vue&amp;react-comparison/"/>
+    <published>2021-05-09T10:55:00.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>从事前端行业以来，我所接触到的项目所使用的前端框架有 Vue、React、Angular，三大框架都有过项目实战经验。不过 Angular 的项目用的还是 1.5.x 版本（已是相当老的版本），因此对 Angular 的新特性几乎没有接触。本文着重就 Vue、React 两大热门框架在项目开发中的使用做一次对比分享。</p>]]>
+    </summary>
+    <title>vue与react项目开发对比</title>
+    <updated>2026-12-18T02:55:21.100Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>krillin</name>
+      <email>zlinchong@163.com</email>
+    </author>
+    <category term="框架实践" scheme="https://web-zlinc.github.io/categories/%E6%A1%86%E6%9E%B6%E5%AE%9E%E8%B7%B5/"/>
+    <category term="vue3" scheme="https://web-zlinc.github.io/tags/vue3/"/>
+    <id>https://web-zlinc.github.io/2021/04/12/vue3-learning-experience/</id>
+    <link href="https://web-zlinc.github.io/2021/04/12/vue3-learning-experience/"/>
+    <published>2021-04-12T21:00:51.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Vue-新特性"><a href="#Vue-新特性" class="headerlink" title="Vue 新特性"></a>Vue 新特性</h2><p><img src="/images/vue3-learning-experience/img-01.png" alt="Vue3 新特性概览"></p>]]>
+    </summary>
+    <title>vue3 学习及使用心得</title>
+    <updated>2026-12-18T02:55:21.100Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>krillin</name>
+      <email>zlinchong@163.com</email>
+    </author>
+    <category term="随笔" scheme="https://web-zlinc.github.io/categories/%E9%9A%8F%E7%AC%94/"/>
+    <category term="about me" scheme="https://web-zlinc.github.io/tags/about-me/"/>
+    <id>https://web-zlinc.github.io/2021/03/16/about-me/</id>
+    <link href="https://web-zlinc.github.io/2021/03/16/about-me/"/>
+    <published>2021-03-16T16:04:45.000Z</published>
+    <summary>
+      <![CDATA[<p>​ 大家好！我是一枚前端攻城狮，在前端领域已经摸爬滚打四年了。这算是我博客的第一篇文章，一直想搭建一个属于自己的博客，花了两天时间终于搭建完成。初来乍到，望各位多多关照。后续会持续更新博客，用于记录日常的学习过程。让我们一起学习，探索大前端领域里的相关知识点，共同进步。</]]>
+    </summary>
+    <title>About me</title>
+    <updated>2026-12-18T02:55:21.100Z</updated>
+  </entry>
+</feed>
